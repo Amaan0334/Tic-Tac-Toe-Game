@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="forgot.css">
+    <link rel="icon" type="image/x-icon" href="logo.png">
+</head>
+<body>
+    <div class="contentContainer">
+        
+        <form id="forgotForm">
+           <h1>Forgot Password</h1>
+           <div class="input-box">
+            <input type="text" id="forgotemail" placeholder="Email" required>
+            <i class='bx bx-envelope'></i>
+           </div>
+
+           
+
+        <button type="submit" class="btn">Send Email</button>
+        <div class="register-link">
+        <p>Already have an account? 
+            <a href="index.html">Login</a>
+        </p>
+        </div>
+        <div class="register-link">
+            <p>Don't have an account? 
+                <a href="proj.html">Register</a>
+            </p>
+            </div>
+        </form>
+    </div>
+    <p id="responseMessage"></p>
+    </div>
+    <script src="forgot.js"></script>
+</body>
+</html>

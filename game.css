@@ -1,0 +1,80 @@
+.cell{
+    width: 75px;
+    height: 75px;
+    border: 2px solid;
+    box-shadow: 0 0 0 2px;
+    line-height: 75px;
+    font-size: 50px;
+    cursor: pointer;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:blueviolet;
+    color:white;
+    padding: 10px 20px;
+}
+.nav{
+  margin-left: auto;
+}
+#loggingout {
+    padding: 8px 16px;
+    background-color: #007bff;  
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+#loggingout:hover {
+    background-color: #0056b3;  /* Darker blue on hover */
+}
+#cellContainer{
+display: grid;
+grid-template-columns: repeat(3 , auto);
+width: 225px;
+height: 225px;
+margin: auto;
+}
+.cell:hover{
+    background-color: rgb(151, 110, 190);
+}
+#game-container{
+    font-family:'Permanent Marker', cursive;
+    text-align: center;
+}
+#game{
+    color:chocolate;
+    font-size: 75px;
+}
+#restartbtn{
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20px;
+    box-shadow:black;
+    background-color:salmon;
+    border-color: brown;
+}
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-image: url('1866.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+#restartbtn:hover{
+    background-color:#fff;
+
+}
+#win-gif-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    background-color: rgba(0, 0, 0, 0.5); /* Optional overlay */
+    padding: 10px;
+    border-radius: 10px;
+}

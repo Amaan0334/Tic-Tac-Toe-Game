@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="stylesheet" href="game.css">
+    <link rel="icon" type="image/x-icon" href="logo.png">
+</head>
+<body>
+        <nav class="navbar">
+            <div class="nav">
+            <button id="loggingout">Logout</button>
+        </div>  
+        </nav>
+        <div id="game-container">
+        <h1 id="game">Tic Tac Toe</h1>
+        <div id="cellContainer">
+            <div cellindex="0" class="cell"></div>
+            <div cellindex="1" class="cell"></div>
+            <div cellindex="2" class="cell"></div>
+            <div cellindex="3" class="cell"></div>
+            <div cellindex="4" class="cell"></div>
+            <div cellindex="5" class="cell"></div>
+            <div cellindex="6" class="cell"></div>
+            <div cellindex="7" class="cell"></div>
+            <div cellindex="8" class="cell"></div>
+        </div>
+        <h2 id="statustext"></h2>
+        <button id="restartbtn"><b>Restart</b></button>
+    </div>
+    <div id="win-gif-container" style="display: none; text-align: center;">
+        <img id="win-gif" src="i-win.gif" alt="Winning Animation" />
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
